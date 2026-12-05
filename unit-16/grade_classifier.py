@@ -1,6 +1,15 @@
 score = float(input("Enter your exma score: "))
 
-if score >= 60:
-    print("Congratulations! you passed the exam.")
+if score >= 70:
+    grade = "A"
+elif score >= 60:
+    grade = "B"
+elif score >= 50:
+    grade = "C"
+elif score >= 45:
+    grade = "D"
 else:
-    print("Sorry, you did not pass the exam.")
+    grade = "F"
+
+print("Your grade is:", grade)
+    
